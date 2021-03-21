@@ -31,6 +31,7 @@
 | 108    |     s32      | Loop end
 | 117    |     u8       | Loop
 | 172    |     s32      | Group (or -1)
+| 176    |     u32      | Sample index
 
 ## EXS group chunk
 
